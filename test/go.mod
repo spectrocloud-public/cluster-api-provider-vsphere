@@ -1,6 +1,6 @@
 module sigs.k8s.io/cluster-api-provider-vsphere/test
 
-go 1.26.11
+go 1.26.12
 
 replace sigs.k8s.io/cluster-api => sigs.k8s.io/cluster-api v1.13.1
 
